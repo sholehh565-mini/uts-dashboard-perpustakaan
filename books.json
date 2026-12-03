@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "judul": "Laskar Pelangi",
+    "penulis": "Andrea Hirata",
+    "kategori": "Novel",
+    "stok": 8
+  },
+  {
+    "id": 2,
+    "judul": "Bumi",
+    "penulis": "Tere Liye",
+    "kategori": "Fantasi",
+    "stok": 4
+  },
+  {
+    "id": 3,
+    "judul": "Negeri 5 Menara",
+    "penulis": "Ahmad Fuadi",
+    "kategori": "Novel",
+    "stok": 12
+  },
+  {
+    "id": 4,
+    "judul": "Atomic Habits",
+    "penulis": "James Clear",
+    "kategori": "Pengembangan Diri",
+    "stok": 6
+  },
+  {
+    "id": 5,
+    "judul": "Filosofi Teras",
+    "penulis": "Henry Manampiring",
+    "kategori": "Filsafat",
+    "stok": 3
+  },
+  {
+    "id": 6,
+    "judul": "Pulang",
+    "penulis": "Tere Liye",
+    "kategori": "Novel",
+    "stok": 0
+  },
+  {
+    "id": 7,
+    "judul": "Bicara Itu Ada Seninya",
+    "penulis": "Oh Su Hyang",
+    "kategori": "Pengembangan Diri",
+    "stok": 7
+  },
+  {
+    "id": 8,
+    "judul": "Sapiens",
+    "penulis": "Yuval Noah Harari",
+    "kategori": "Sejarah",
+    "stok": 5
+  },
+  {
+    "id": 9,
+    "judul": "Laut Bercerita",
+    "penulis": "Leila S. Chudori",
+    "kategori": "Novel",
+    "stok": 9
+  },
+  {
+    "id": 10,
+    "judul": "Rich Dad Poor Dad",
+    "penulis": "Robert T. Kiyosaki",
+    "kategori": "Bisnis",
+    "stok": 2
+  },
+  {
+    "id": 11,
+    "judul": "Dilan 1990",
+    "penulis": "Pidi Baiq",
+    "kategori": "Romansa",
+    "stok": 11
+  },
+  {
+    "id": 12,
+    "judul": "Perahu Kertas",
+    "penulis": "Dee Lestari",
+    "kategori": "Romansa",
+    "stok": 0
+  },
+  {
+    "id": 13,
+    "judul": "Bumi Manusia",
+    "penulis": "Pramoedya Ananta Toer",
+    "kategori": "Sejarah",
+    "stok": 6
+  },
+  {
+    "id": 14,
+    "judul": "The Psychology of Money",
+    "penulis": "Morgan Housel",
+    "kategori": "Keuangan",
+    "stok": 4
+  },
+  {
+    "id": 15,
+    "judul": "Sebuah Seni untuk Bersikap Bodo Amat",
+    "penulis": "Mark Manson",
+    "kategori": "Pengembangan Diri",
+    "stok": 10
+  },
+  {
+    "id": 16,
+    "judul": "Cantik Itu Luka",
+    "penulis": "Eka Kurniawan",
+    "kategori": "Novel",
+    "stok": 1
+  },
+  {
+    "id": 17,
+    "judul": "Deep Work",
+    "penulis": "Cal Newport",
+    "kategori": "Produktivitas",
+    "stok": 8
+  },
+  {
+    "id": 18,
+    "judul": "Hujan",
+    "penulis": "Tere Liye",
+    "kategori": "Novel",
+    "stok": 0
+  },
+  {
+    "id": 19,
+    "judul": "How to Win Friends and Influence People",
+    "penulis": "Dale Carnegie",
+    "kategori": "Pengembangan Diri",
+    "stok": 13
+  },
+  {
+    "id": 20,
+    "judul": "Madilog",
+    "penulis": "Tan Malaka",
+    "kategori": "Filsafat",
+    "stok": 5
+  }
+]
